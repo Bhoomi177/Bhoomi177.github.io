@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhoomi Jain | AI & Cybersecurity Engineer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loader-wrapper">
+    <div class="loader">
+      <div class="loader-ring"></div>
+      <div class="loader-text">Loading</div>
+    </div>
+  </div>
+
+  <div class="backdrop">
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="orb orb-c"></div>
+    <div class="grid-overlay"></div>
+    <canvas id="particle-canvas"></canvas>
+  </div>
+
+  <header class="nav">
+    <div class="brand" id="nav-brand">Bhoomi Jain</div>
+    <nav class="nav-links" id="nav-links">
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions" id="nav-actions">
+      <a class="ghost" id="nav-email" href="mailto:bhoomijain10@gmail.com">Email</a>
+      <a class="pill" id="nav-github" href="https://github.com/Bhoomi177" target="_blank" rel="noreferrer">GitHub</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero panel reveal">
+      <div class="hero-text">
+        <div class="eyebrow" id="hero-eyebrow">AI & Cybersecurity Engineer - NLP Specialist - Cloud Solutions</div>
+        <h1 id="hero-title">Building secure, intelligent systems with AI-powered solutions.</h1>
+        <p class="lede" id="hero-description">I design and develop AI-driven applications that combine NLP, cybersecurity, and cloud technologies. From phishing detection systems to resume shortlisting tools, I turn complex security challenges into intelligent, automated solutions.</p>
+        <div class="badge-row" id="hero-badges">
+          <span class="badge">NLP & Deep Learning</span>
+          <span class="badge">Cybersecurity AI</span>
+          <span class="badge">AWS Cloud</span>
+        </div>
+        <div class="cta-row">
+          <a class="pill" id="hero-cta-email" href="mailto:bhoomijain10@gmail.com">Let's collaborate</a>
+          <a class="ghost" id="hero-cta-github" href="https://github.com/Bhoomi177" target="_blank" rel="noreferrer">View GitHub</a>
+        </div>
+        <div class="stat-row" id="hero-stats">
+          <div class="stat">
+            <div class="stat-number">95.8%</div>
+            <div class="stat-label">Phishing detection accuracy</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">10K+</div>
+            <div class="stat-label">Emails analyzed with BERT</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">60%</div>
+            <div class="stat-label">Reduction in manual screening time</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="card-header">
+          <div>
+            <div class="tiny">Current focus</div>
+            <div class="card-title" id="focus-title">AI-Powered Cybersecurity</div>
+          </div>
+          <div class="pulse-dot"></div>
+        </div>
+        <div class="card-body">
+          <div class="chip-row" id="focus-chips">
+            <span class="chip">BERT</span>
+            <span class="chip">Flask/FastAPI</span>
+            <span class="chip">AWS EC2</span>
+          </div>
+          <p id="focus-description">Developing intelligent security systems that leverage NLP and threat intelligence to detect and prevent cyber attacks in real-time.</p>
+          <div class="mini-grid" id="focus-details">
+            <div>
+              <div class="mini-label">Deploy</div>
+              <div class="mini-value">AWS (EC2, S3)</div>
+            </div>
+            <div>
+              <div class="mini-label">APIs</div>
+              <div class="mini-value">FastAPI - Flask</div>
+            </div>
+            <div>
+              <div class="mini-label">ML/AI</div>
+              <div class="mini-value">PyTorch - TensorFlow</div>
+            </div>
+            <div>
+              <div class="mini-label">Security</div>
+              <div class="mini-value">Threat Intelligence APIs</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel highlight reveal">
+      <div class="section-heading">
+        <div class="eyebrow">Professional Summary</div>
+        <h2>Building secure AI solutions end-to-end.</h2>
+      </div>
+      <div class="summary-grid" id="summary-grid">
+        <!-- Summary items loaded from JSON -->
+      </div>
+    </section>
+
+    <section id="skills" class="panel reveal">
+      <div class="section-heading">
+        <div class="eyebrow">Technical Range</div>
+        <h2>Tools to secure, automate, and deploy.</h2>
+      </div>
+      <div class="skills-grid" id="skills-grid">
+        <!-- Skills loaded from JSON -->
+      </div>
+    </section>
+
+    <section id="projects" class="panel highlight reveal">
+      <div class="section-heading">
+        <div class="eyebrow">AI & Cybersecurity Projects</div>
+        <h2">Security-focused, NLP-powered, production-ready.</h2>
+      </div>
+      <div class="projects-grid" id="projects-grid">
+        <!-- Projects loaded from JSON -->
+      </div>
+    </section>
+
+    <section id="experience" class="panel reveal">
+      <div class="section-heading">
+        <div class="eyebrow">Professional Experience</div>
+        <h2>Designing immersive digital experiences.</h2>
+      </div>
+      <div class="timeline" id="experience-timeline">
+        <!-- Experience loaded from JSON -->
+      </div>
+    </section>
+
+    <section id="education" class="panel highlight reveal">
+      <div class="section-heading">
+        <div class="eyebrow">Academic</div>
+        <h2>Learning and research.</h2>
+      </div>
+      <div class="edu-grid" id="education-grid">
+        <!-- Education loaded from JSON -->
+      </div>
+    </section>
+
+    <section class="panel highlight reveal">
+      <div class="section-heading">
+        <div class="eyebrow">Certifications</div>
+        <h2>Validating skills formally.</h2>
+      </div>
+      <div class="list-block" id="certifications-list">
+        <!-- Certifications loaded from JSON -->
+      </div>
+    </section>
+
+    <section id="contact" class="panel reveal">
+      <div class="section-heading">
+        <div class="eyebrow">Contact</div>
+        <h2>Let's build something intelligent.</h2>
+      </div>
+      <div class="contact-grid" id="contact-grid">
+        <!-- Contact info loaded from JSON -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span id="footer-name">Bhoomi Jain - AI & Cybersecurity Engineer</span>
+    <span class="dot">&bull;</span>
+    <span id="footer-location">Based in Delhi, India</span>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button class="scroll-to-top" id="scroll-to-top" aria-label="Scroll to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

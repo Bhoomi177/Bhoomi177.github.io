@@ -1,0 +1,221 @@
+{
+  "personal": {
+    "name": "Bhoomi Jain",
+    "title": "AI & Cybersecurity Engineer | NLP Specialist | Cloud Solutions",
+    "tagline": "Building secure, intelligent systems with AI-powered solutions.",
+    "description": "I design and develop AI-driven applications that combine NLP, cybersecurity, and cloud technologies. From phishing detection systems to resume shortlisting tools, I turn complex security challenges into intelligent, automated solutions.",
+    "email": "bhoomijain10@gmail.com",
+    "phone": "+91 85957 71857",
+    "github": "https://github.com/Bhoomi177",
+    "linkedin": "https://linkedin.com/in/bhoomi21",
+    "location": "Delhi, India",
+    "badges": [
+      "NLP & Deep Learning",
+      "Cybersecurity AI",
+      "AWS Cloud"
+    ]
+  },
+  "stats": [
+    {
+      "number": "95.8%",
+      "label": "Phishing detection accuracy"
+    },
+    {
+      "number": "10K+",
+      "label": "Emails analyzed with BERT"
+    },
+    {
+      "number": "60%",
+      "label": "Reduction in manual screening time"
+    }
+  ],
+  "currentFocus": {
+    "title": "AI-Powered Cybersecurity",
+    "description": "Developing intelligent security systems that leverage NLP and threat intelligence to detect and prevent cyber attacks in real-time.",
+    "technologies": [
+      "BERT",
+      "Flask/FastAPI",
+      "AWS EC2"
+    ],
+    "details": [
+      {
+        "label": "Deploy",
+        "value": "AWS (EC2, S3)"
+      },
+      {
+        "label": "APIs",
+        "value": "FastAPI - Flask"
+      },
+      {
+        "label": "ML/AI",
+        "value": "PyTorch - TensorFlow"
+      },
+      {
+        "label": "Security",
+        "value": "Threat Intelligence APIs"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "title": "AI-Driven Security Solutions",
+      "description": "Built NLP-based phishing detection achieving 95.8% accuracy, integrating BERT with threat intelligence APIs for real-time email classification."
+    },
+    {
+      "title": "Intelligent Automation",
+      "description": "Developed resume shortlisting tools using TF-IDF and cosine similarity, reducing manual screening time by 60% with 85% accuracy."
+    },
+    {
+      "title": "Cloud-Native Deployments",
+      "description": "Deployed full-stack AI solutions on AWS EC2 with S3 storage, ensuring 99% uptime and sub-1.5s response times for global users."
+    }
+  ],
+  "skills": [
+    {
+      "category": "Languages & Frameworks",
+      "technologies": "Python, JavaScript, C++, HTML/CSS, SQL, ReactJS, PyTorch, TensorFlow, FastAPI."
+    },
+    {
+      "category": "AI/ML & Data",
+      "technologies": "NLP, Deep Learning, Transfer Learning, CLIP, GPT-2/3, BERT, OpenCV, Pandas, NumPy, Scikit-learn, Matplotlib."
+    },
+    {
+      "category": "Tools & Platforms",
+      "technologies": "AWS (EC2, S3), Git/GitHub, Docker, Google Colab, Jupyter, REST APIs, Postman, Google Analytics, Data Studio."
+    },
+    {
+      "category": "Design & Marketing",
+      "technologies": "Adobe Illustrator, Photoshop, Figma, Canva, Meta Business Suite, SEO, CTR optimization, Social Media Analytics."
+    },
+    {
+      "category": "Cybersecurity",
+      "technologies": "Threat Intelligence APIs, VirusTotal, IBM X-Force, Encryption (AES, DES), Secure Key Management, File Integrity Verification."
+    },
+    {
+      "category": "NLP & Text Processing",
+      "technologies": "spaCy, TF-IDF, Cosine Similarity, PDF Parsing, Keyword Extraction, Text Classification, Sentiment Analysis."
+    }
+  ],
+  "projects": [
+    {
+      "title": "AI-Powered Phishing Email Detector",
+      "description": "NLP-based phishing detection system using BERT and threat intelligence APIs, achieving 95.8% classification accuracy.",
+      "tag": "BERT - FastAPI - AWS",
+      "github": "https://github.com/Bhoomi177",
+      "highlights": [
+        "Developed NLP-based phishing detection using BERT achieving 95.8% accuracy on 10,000+ emails.",
+        "Built RESTful API with Flask/FastAPI reducing manual threat analysis time by 80%.",
+        "Integrated VirusTotal and IBM X-Force APIs improving threat detection reliability by 30%.",
+        "Deployed on AWS EC2 with S3 storage ensuring 99% uptime and <1.5s response time."
+      ]
+    },
+    {
+      "title": "AI-Powered Resume Shortlisting Tool",
+      "description": "NLP-based tool analyzing resumes and job descriptions to generate match scores with 85% accuracy.",
+      "tag": "Python - spaCy - Flask",
+      "github": "https://github.com/Bhoomi177",
+      "highlights": [
+        "Built NLP tool using TF-IDF and cosine similarity achieving 85% accuracy across 50+ test cases.",
+        "Extracted and compared key skills using Python, spaCy, and scikit-learn with PDF parsing.",
+        "Established modular backend using Flask with web interface for recruiters.",
+        "Reduced manual screening time by 60% through automated ranking and skill-matching."
+      ]
+    },
+    {
+      "title": "Cryptography Application",
+      "description": "Cross-platform encryption application integrating AES, DES, and Caesar Cipher for secure file operations.",
+      "tag": "Python - PyCryptodome - Security",
+      "github": "https://github.com/Bhoomi177",
+      "highlights": [
+        "Developed cross-platform encryption in Python using PyCryptodome for 100+ users.",
+        "Implemented secure key management and file integrity verification.",
+        "Decreased unauthorized file modifications by 40% with industry-standard protocols.",
+        "Designed intuitive interface with automated encryption status reporting."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "period": "Jul 2023 – Sep 2023",
+      "company": "TheMobiAdz",
+      "location": "India",
+      "role": "Metaverse and UI/UX Developer - Intern",
+      "achievements": [
+        "Enhanced user interaction time by 35% by designing immersive Metaverse interfaces using AWS Cloud9, Adobe Illustrator, and Canva.",
+        "Implemented Figma-based user-centered design systems applying color theory and accessibility heuristics.",
+        "Increased brand engagement by 20% through cross-functional collaboration with product and marketing teams.",
+        "Conducted data-driven A/B testing to refine 3D interface components and optimize VR/AR environments.",
+        "Leveraged metrics from Google Analytics and Hotjar heatmaps for interactive environment optimization."
+      ],
+      "technologies": "AWS Cloud9, Adobe Illustrator, Figma, Canva, Google Analytics, Hotjar, VR/AR Development."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Computer Application",
+      "institution": "Amity University, Uttar Pradesh",
+      "period": "Aug 2025 – Mar 2027",
+      "focus": "Focus: Big Data, Cyber Security, AI/ML",
+      "coursework": "Coursework: Big Data and Data Analytics, Cyber Security, Data Structures & Algorithms, AI and Machine Learning."
+    },
+    {
+      "degree": "Bachelor of Computer Application",
+      "institution": "Amity University, Uttar Pradesh",
+      "period": "Sep 2022 – Apr 2025",
+      "focus": "Focus: Big Data, Cyber Security, AI/ML",
+      "coursework": "Coursework: Big Data and Data Analytics, Cyber Security, Data Structures & Algorithms, AI and Machine Learning."
+    },
+    {
+      "degree": "High School, CBSE Board",
+      "institution": "Saai Memorial Girls School",
+      "period": "Apr 2021 – Mar 2022",
+      "location": "Geeta Colony, Delhi",
+      "focus": "Field of Study: Commerce with Information Practices"
+    }
+  ],
+  "publications": [],
+  "certifications": [
+    {
+      "name": "AWS Cloud Practitioner Essentials",
+      "issuer": "Amazon Web Services",
+      "id": "",
+      "status": "Completed"
+    },
+    {
+      "name": "Introduction to Networking and Cloud Computing",
+      "issuer": "Microsoft (Coursera)",
+      "id": "",
+      "status": "Completed"
+    },
+    {
+      "name": "Introduction to Computers, Operating Systems and Security",
+      "issuer": "Microsoft (Coursera)",
+      "id": "",
+      "status": "Completed"
+    },
+    {
+      "name": "Introduction to Cybersecurity",
+      "issuer": "Cisco Networking Academy",
+      "id": "",
+      "status": "Completed"
+    },
+    {
+      "name": "Microsoft Azure AI Fundamentals",
+      "issuer": "Microsoft",
+      "id": "",
+      "status": "Completed"
+    },
+    {
+      "name": "Microsoft Azure Fundamentals: Describe Cloud Concepts",
+      "issuer": "Microsoft",
+      "id": "",
+      "status": "Completed"
+    },
+    {
+      "name": "Elements of AI",
+      "issuer": "University of Helsinki",
+      "id": "",
+      "status": "Completed"
+    }
+  ]
+}
